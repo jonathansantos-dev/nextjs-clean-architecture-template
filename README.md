@@ -2,7 +2,7 @@
 
 A production-ready boilerplate demonstrating Clean Architecture principles applied to a Next.js 15 e-commerce frontend. Built with TypeScript, shadcn/ui, TanStack Query, and Zod.
 
-This template is the companion repository to the article [*"Clean Architecture in React: Why Most Frontend Teams Are Building It Wrong"*](https://dev.to/jonathansantos).
+This template is the companion repository to the article [*"Clean Architecture in React: Why Most Frontend Teams Are Building It Wrong"*](https://medium.com/@jonathandossantos.c/clean-architecture-in-react-why-most-frontend-teams-are-building-it-wrong-3b733c2496c5).
 
 ---
 
